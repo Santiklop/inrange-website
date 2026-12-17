@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OECD Transfer Pricing Guidelines in Claude and ChatGPT — connector guide | inRange</title>
-<meta name="description" content="A free, read-only connector that lets Claude and ChatGPT search the OECD Transfer Pricing Guidelines, quote paragraphs word for word with their numbers, and check paragraph numbers. How to add it and what it covers.">
+<title>OECD Transfer Pricing Guidelines in Claude — connector guide | inRange</title>
+<meta name="description" content="A free, read-only connector that lets Claude search the OECD Transfer Pricing Guidelines, quote paragraphs word for word with their numbers, and check paragraph numbers. How to add it and what it covers.">
 <link rel="canonical" href="https://www.inrange.nl/connector/guidelines/">
-<meta property="og:title" content="The OECD Transfer Pricing Guidelines in Claude and ChatGPT">
-<meta property="og:description" content="A free, read-only connector that lets Claude and ChatGPT quote the OECD Transfer Pricing Guidelines paragraph by paragraph, word for word.">
+<meta property="og:title" content="The OECD Transfer Pricing Guidelines in Claude">
+<meta property="og:description" content="A free, read-only connector that lets Claude quote the OECD Transfer Pricing Guidelines paragraph by paragraph, word for word.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.inrange.nl/connector/guidelines/">
 <meta property="og:site_name" content="inRange">
@@ -29,12 +29,12 @@
 </div></header>
 
 <main>
-<p class="eyebrow">Connector for Claude and ChatGPT</p>
-<h1>The OECD Transfer Pricing Guidelines, paragraph by paragraph, inside Claude and ChatGPT</h1>
-<p class="lead">Claude and ChatGPT can search the text of the Guidelines, quote the paragraphs that answer your question word for word with their numbers, and check paragraph numbers that they or you cite.</p>
+<p class="eyebrow">Connector for Claude</p>
+<h1>The OECD Transfer Pricing Guidelines, paragraph by paragraph, inside Claude</h1>
+<p class="lead">Claude can search the text of the Guidelines, quote the paragraphs that answer your question word for word with their numbers, and check paragraph numbers that it or you cite.</p>
 
 <h2 id="what">What it does</h2>
-<p>The connector gives Claude and ChatGPT the OECD’s own text as this site publishes it under <a href="/Paragraphs/">OECD TPG by paragraph</a>: the 2022 Guidelines and the Amount B annex. The assistant decides when to use it. A typical exchange:</p>
+<p>The connector gives Claude the OECD’s own text as this site publishes it under <a href="/Paragraphs/">OECD TPG by paragraph</a>: the 2022 Guidelines and the Amount B annex. Claude decides when to use it. A typical exchange:</p>
 <div class="exchange">
 <p><span class="who">You</span>How should a cash pool leader be rewarded under the OECD Guidelines? Quote the relevant paragraphs.</p>
 <p><span class="who">Claude</span>Answers the question and quotes the paragraphs of Chapter X on rewarding the cash pool leader word for word, with their numbers, the OECD citation and a link to each paragraph on this site.</p>
@@ -57,18 +57,8 @@
 <h3>In Claude Code</h3>
 <pre><code>claude mcp add --transport http oecd-tp-guidelines https://tpg.inrange.nl/mcp</code></pre>
 
-<h2 id="chatgpt">Add it to ChatGPT</h2>
-<p>In ChatGPT on the web, with the same address:</p>
-<ol>
-<li>Open <strong>Plugins</strong>, select <strong>Add</strong>, then <strong>Add custom MCP server</strong>.</li>
-<li>Enter a name, for example <em>OECD TP Guidelines by inRange</em>, and under <strong>Connection</strong> the address above.</li>
-<li>Choose no authentication, because the connector has no login. Confirm, then select <strong>Create as a plugin</strong>.</li>
-<li>In a chat, pick the plugin from the <strong>+</strong> menu, or simply ask: ChatGPT uses it where a question calls for it.</li>
-</ol>
-<p>Whether you can add your own server depends on your ChatGPT plan, and in a Business or Enterprise workspace an admin may have to allow it first. When the connector is listed in ChatGPT’s plugin directory, you will also find it there as <em>OECD TP Guidelines by inRange</em>.</p>
-
 <h2 id="ask">What to ask</h2>
-<p>You do not have to mention the connector. When it is switched on, Claude or ChatGPT uses it where a question calls for it. Some questions that work well:</p>
+<p>You do not have to mention the connector. When it is switched on, Claude uses it where a question calls for it. Some questions that work well:</p>
 <ul>
 <li>How should a cash pool leader be rewarded under the OECD Guidelines? Quote the paragraphs.</li>
 <li>Quote paragraph 1.142 of the Transfer Pricing Guidelines.</li>

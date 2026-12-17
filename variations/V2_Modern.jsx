@@ -851,7 +851,7 @@ function V2_Modern() {
           ))}
         </nav>
         <div style={{ maxWidth: 1320, margin: isMobile ? '24px auto 0' : '28px auto 0', paddingTop: 24, borderTop: '1px solid var(--border-subtle)', display: 'flex', flexDirection: isMobile ? 'column' : 'row', gap: isMobile ? 12 : 0, justifyContent: 'space-between', fontSize: 12, color: 'var(--fg-3)' }}>
-          <div>© 2026 inRange Solutions B.V.</div>
+          <div>© 2026 inRange Solutions B.V. · KvK&nbsp;96973676</div>
           <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap', alignItems: 'center' }}>
             <a href="#top" onClick={scrollTo('top')} style={{ color: 'inherit', textDecoration: 'none', cursor: 'pointer' }}>Back to top</a>
             {[

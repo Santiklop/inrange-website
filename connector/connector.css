@@ -64,8 +64,9 @@ td:first-child{white-space:nowrap}
 .footer-inner{max-width:760px;margin:0 auto;padding:22px 20px 40px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 .site-footer a{color:inherit}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
-/* The KvK number follows the copyright line; on narrow screens it takes a line of its own, without the dot. */
-@media (max-width:520px){.footer-kvk{display:block}.footer-kvk-sep{display:none}}
+/* The KvK and VAT numbers follow the copyright line, as on the homepage and TP Documentation;
+   on narrow screens they take a line of their own, without the leading dot. */
+@media (max-width:560px){.footer-reg{display:block}.footer-reg-sep{display:none}}
 
 @media (max-width:560px){
   body{font-size:16px}

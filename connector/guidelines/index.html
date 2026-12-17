@@ -42,19 +42,17 @@
 <p>It is read-only and free. It needs no account, and nothing you ask is stored.</p>
 
 <h2 id="add">Add it to Claude</h2>
-<p>The connector’s address is:</p>
+<p>The connector is listed in Claude’s directory as <a href="https://claude.ai/directory/connectors/inrange-oecd-tpg"><em>OECD Transfer Pricing Guidelines by inRange</em></a>. Its address is:</p>
 <pre><code>https://tpg.inrange.nl/mcp</code></pre>
 
 <h3>In Claude on the web, desktop or phone</h3>
 <ol>
-<li>Open <strong>Customize &gt; Connectors</strong>.</li>
-<li>Select <strong>Add</strong>, then <strong>Add custom connector</strong>.</li>
-<li>Enter a name, for example <em>OECD TP Guidelines</em>, and the address above. Select <strong>Continue</strong>.</li>
-<li>For authentication choose <strong>No sign-in</strong>, then select <strong>Add</strong>. Claude may first say that it could not determine how the server signs in. That is expected, because the connector has no login.</li>
+<li>Open <a href="https://claude.ai/directory/connectors/inrange-oecd-tpg">its page in Claude’s directory</a>.</li>
+<li>Add it, then select <strong>Connect</strong>. It needs no sign-in.</li>
 <li>In a chat, open the <strong>+</strong> menu, choose <strong>Connectors</strong> and switch it on.</li>
 </ol>
-<p>On a Team or Enterprise plan, an Owner adds it once for the organisation under <strong>Organization settings &gt; Connectors</strong>. Members then find it under <strong>Customize &gt; Connectors</strong>. The Free plan allows one custom connector.</p>
-<p>When the connector is listed in Claude’s directory, you will also find it there as <em>OECD Transfer Pricing Guidelines by inRange</em>.</p>
+<p>On a Team or Enterprise plan, an Owner may first have to allow it for the organisation under <strong>Organization settings &gt; Connectors</strong>.</p>
+<p>You can also add it as a custom connector with the address above: under <strong>Customize &gt; Connectors</strong>, select <strong>Add</strong>, then <strong>Add custom connector</strong>, and choose <strong>No sign-in</strong>. Claude may first say that it could not determine how the server signs in. That is expected, because the connector has no login. The Free plan allows one custom connector.</p>
 
 <h3>In Claude Code</h3>
 <pre><code>claude mcp add --transport http oecd-tp-guidelines https://tpg.inrange.nl/mcp</code></pre>
